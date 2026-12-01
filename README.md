@@ -7,7 +7,7 @@
 <a href="https://www.linkedin.com/in/sathya-ruba-29119327a/"><img src="./btn-linkedin.svg" height="44" alt="LinkedIn"/></a>
 <a href="https://sathya-2006.github.io/Portfolio/"><img src="./btn-portfolio.svg" height="44" alt="Portfolio"/></a>
 <a href="https://github.com/Sathya-2006?tab=repositories"><img src="./btn-repos.svg" height="44" alt="Repositories"/></a>
-<a href="./resume.pdf"><img src="./btn-resume.svg" height="44" alt="Resume"/></a>
+<a href="./Sathyaruba_M_Resume_Data_Analyst.pdf"><img src="./btn-resume.svg" height="44" alt="Resume"/></a>
 
 <br/><br/>
 
